@@ -3,7 +3,7 @@
 
 package:
   name: r-naturalsort
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cd38a9c5f323f61459e6096cdbf4493851d40497baf671af4f8dfe9a7c00e857
 
 build:
-  number: 1007
+  number: 1008
   noarch: generic
   rpaths:
     - lib/R/lib/
